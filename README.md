@@ -1,2 +1,1 @@
-# Laboratorio-GitHub-TPA
-laboratorio-git-tec
+# Laboratorio de Git y GitHub - TPA
